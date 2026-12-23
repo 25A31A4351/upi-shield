@@ -1,0 +1,260 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f4f8;
+    color: #222;
+}
+
+header {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+nav {
+    background: #176b87;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+.hero {
+    background: linear-gradient(135deg, #176b87, #102a43);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #ffd166;
+    color: #102a43;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.checker {
+    background: white;
+    margin: 35px auto;
+    padding: 35px;
+    text-align: center;
+    width: 85%;
+    max-width: 650px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #00000020;
+}
+
+.checker h2 {
+    color: #176b87;
+    margin-bottom: 15px;
+}
+
+input {
+    width: 80%;
+    padding: 13px;
+    margin: 20px 0;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+button {
+    background: #176b87;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #102a43;
+}
+
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.tips {
+    background: white;
+    margin: 35px auto;
+    padding: 30px;
+    width: 85%;
+    max-width: 650px;
+    border-radius: 12px;
+}
+
+.tips h2 {
+    color: #176b87;
+    margin-bottom: 15px;
+}
+
+.tips li {
+    margin: 12px 0;
+}
+
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.checker input[type="text"] {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #176b87;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.checker .qr-options button {
+    flex: 1;
+}
+
+.checker > button {
+    width: 100%;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+#camera {
+    width: 100%;
+    max-width: 400px;
+    margin: 15px auto;
+    border-radius: 12px;
+}
+
+#result, #qrResult {
+    overflow-wrap: anywhere;
+}
+
+/* Responsive design for all devices */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img, video {
+    max-width: 100%;
+}
+
+header h1 {
+    font-size: clamp(25px, 5vw, 35px);
+}
+
+.hero {
+    padding: clamp(40px, 10vw, 80px) 15px;
+}
+
+.hero h2 {
+    font-size: clamp(23px, 5vw, 36px);
+}
+
+.checker, .tips {
+    width: 90%;
+    max-width: 650px;
+}
+
+.checker input[type="text"] {
+    width: 100%;
+}
+
+.qr-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.qr-options button {
+    flex: 1 1 120px;
+}
+
+#camera {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+button, input {
+    max-width: 100%;
+}
+
+@media (max-width: 600px) {
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 4px;
+        font-size: 14px;
+    }
+
+    .checker, .tips {
+        width: 94%;
+        padding: 20px;
+    }
+
+    .qr-options {
+        flex-direction: column;
+    }
+
+    .qr-options button {
+        width: 100%;
+    }
+
+    .hero h2 {
+        line-height: 1.3;
+    }
+
+    input {
+        font-size: 16px;
+    }
+}

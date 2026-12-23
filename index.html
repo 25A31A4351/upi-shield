@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPI Shield - Stay Safe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🛡️ UPI Shield</h1>
+        <p>Your Safety, Our Priority</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#check">Check UPI</a>
+        <a href="#tips">Safety Tips</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <h2>Stay Safe from UPI Frauds!</h2>
+        <p>Think Before You Pay. Stay Protected.</p>
+        <a href="#check" class="btn">Check Now</a>
+    </section>
+
+
+<section id="check" class="checker">
+
+    <h2>🔍 Suspicious UPI Checker</h2>
+
+    <p>Enter UPI ID, paste a link or scan/upload QR code.</p>
+
+    <input
+        type="text"
+        id="upiInput"
+        placeholder="Enter UPI ID / Payment Link"
+    >
+
+    <div class="qr-options">
+
+        <button onclick="startCamera()">
+            📷 Scan QR
+        </button>
+
+        <button onclick="document.getElementById('qrFile').click()">
+            📁 Upload QR
+        </button>
+
+        <button onclick="stopCamera()">
+            Stop Camera
+        </button>
+
+    </div>
+
+    <input
+        type="file"
+        id="qrFile"
+        accept="image/*"
+        onchange="scanImage(event)"
+        hidden
+    >
+
+    <video id="camera" autoplay playsinline></video>
+
+    <p id="cameraStatus"></p>
+
+    <canvas id="qrCanvas" hidden></canvas>
+
+    <button onclick="checkInput()">
+        🔍 Check For Fraud
+    </button>
+
+    <div id="result"></div>
+    <div id="qrResult"></div>
+
+</section>
+
+
+    <section id="tips" class="tips">
+        <h2>Safety Tips</h2>
+        <ul>
+            <li>Never share your UPI PIN.</li>
+            <li>Never click unknown payment links.</li>
+            <li>Verify the receiver before paying.</li>
+            <li>Remember: Receiving money never requires your UPI PIN.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2026 UPI Shield | Stay Alert, Stay Safe</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
